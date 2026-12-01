@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Brian Pugh&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 2608, Total Commits  (last year) : 1941, Total PRs: 1644, Total Issues: 160, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 2609, Total Commits  (last year) : 1947, Total PRs: 1645, Total Issues: 160, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 3.2210900415110952;
+        stroke-dashoffset: 3.21088967589421;
       }
     }
   
